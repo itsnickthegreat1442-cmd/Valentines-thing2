@@ -1,0 +1,67 @@
+/* style.css */
+
+body {
+    font-family: Arial, sans-serif; /* Fallback font family */
+    text-align: center; /* Center-align text */
+    margin: 0; /* Remove default margin */
+    background-color: #FADADD; /* Set background color to light pink */
+    font-size: 16px; /* Base font size for rem calculations */
+    line-height: 1.4;
+}
+
+#container {
+    display: flex; /* Use flexbox layout */
+    flex-direction: column; /* Stack elements vertically */
+    align-items: center; /* Center-align items horizontally */
+    justify-content: center; /* Center-align items vertically */
+    height: 100vh; /* Make the container full viewport height */
+}
+
+#image-container {
+    /* Placeholder styles for images: adjust or remove if not needed */
+    width: 240px;
+    height: 240px;
+    margin-bottom: 1.5rem;
+    background-size: cover;
+    background-position: center;
+    border-radius: 8px;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.08);
+}
+
+#question {
+    font-family: 'Sacramento', cursive; /* Apply Sacramento font to the question */
+    font-size: 3.25rem; /* ~52px at 16px base */
+}
+
+#options {
+    margin-top: 20px; /* Add space above the options */
+}
+
+button {
+    padding: 0.625rem 1.25rem; /* responsive padding */
+    margin: 0 0.625rem; /* responsive margin */
+    font-size: 1.625rem; /* ~26px at 16px base */
+    font-family: 'Sacramento', cursive; /* Apply Sacramento font to the options */
+    background-color: #e94f6d; /* Slightly darker pink for better contrast */
+    color: #ffffff; /* Set text color to white */
+    border: none; /* Remove button border */
+    border-radius: 6px;
+    cursor: pointer; /* Set cursor to pointer on hover */
+    box-shadow: 0 6px 18px rgba(233,79,109,0.14);
+    transition: background-color 150ms ease, transform 120ms ease;
+}
+
+button:hover {
+    background-color: #d94461;
+    transform: translateY(-1px);
+}
+
+button:active {
+    transform: translateY(0);
+}
+
+/* Visible focus for keyboard users */
+button:focus-visible {
+    outline: 3px solid rgba(0,0,0,0.12);
+    outline-offset: 3px;
+}
